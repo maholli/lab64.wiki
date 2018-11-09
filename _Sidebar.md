@@ -10,7 +10,6 @@
 * [[Machine Tools]]
 
 **Equipment**
-* [[Equipment]]
 * [[Oscilloscope]]
 * [[Power Supply]]
 * [[Function Generator]]

@@ -1,3 +1,7 @@
+<p align="middle">
+  <img width="400" src="https://github.com/maholli/lab64/blob/master/media/Lab64Logo-White.png">
+</p>
+
 # Welcome to the lab64 wiki!
 
 In this wiki you'll find tutorials, equipment documentation, and procedures to help you get things done (like install software, etc).
