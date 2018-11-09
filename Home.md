@@ -4,7 +4,7 @@
 
 # Welcome to the lab64 wiki!
 
-In this wiki you'll find tutorials, equipment documentation, and procedures to help you get things done (like install software, etc).
+In this wiki you'll find tutorials, equipment documentation, and procedures to help you get things done (like lab access, installing software, etc).
 
 We also try to help keep track of events, workshops, and other things of interest associated with the lab.
 
