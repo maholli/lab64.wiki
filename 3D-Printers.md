@@ -1,5 +1,3 @@
-**Work in progress**
-
 lab64 has four 3D printers available for use during normal business hours by students that have completed the training with a lab64 CA. The printers are separated into two categories, each requiring their own training. 
 
 **Printers are available from 9am to 5pm on weekdays unless the student has been trained and granted after hours access**
@@ -18,7 +16,7 @@ lab64 has four 3D printers available for use during normal business hours by stu
 
 If you are new to 3D printing and unsure which category of printer to be trained on first, this article does a good job of introducing the two technologies: https://all3dp.com/fdm-vs-sla/
 
-== Training ==
+## Training
 Students must complete each of the items below before they are permitted to independently operate the 3D printers.
 
 * Finish reading this entire wiki page. Students are expected to know and understand the basics of 3D printers **before** scheduling a training with the lab64 CAs
