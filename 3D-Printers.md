@@ -2,18 +2,29 @@ lab64 has four 3D printers available for use during normal business hours by stu
 
 **Printers are available from 9am to 5pm on weekdays unless the student has been trained and granted after hours access**
 
-| Fused Deposition (FDM) Printers                                       	| Stereolithography (SLA) Printers 	|
-|-----------------------------------------------------------------------	|----------------------------------	|
-| Ultimaker 3                                                           	| Form 2                         	|
-| LulzBot TAZ 6                                                         	| Form 1                         	|
-|    Rapid prototyping                                                     	|                                  	|
-|    Low-cost models                                                       	|                                  	|
-|    For experimenting                                                     	|                                  	|
-|    When precision and surface finish are not crucial                     	|                                  	|
-|    When intricate details and/or a very smooth surface finish is crucial 	|                                  	|
-|    When strength and durability of the model is not crucial              	|                                  	|
-|    For creating intricate molds for casting                              	|                                  	|
+| Fused Deposition (FDM) Printers                                       	|
+|-----------------------------------------------------------------------	|
+| Ultimaker 3                                                           	|
+| LulzBot TAZ 6                                                         	|
+|    Rapid prototyping                                                     	|
+|    Low-cost models                                                       	|
+|    For experimenting                                                     	|
+|    When precision and surface finish are not crucial                     	|
+|    When intricate details and/or a very smooth surface finish is crucial 	|
+|    When strength and durability of the model is not crucial              	|
+|    For creating intricate molds for casting                              	|
 
+| Stereolithography (SLA) Printers 	|
+|----------------------------------	|
+| Form 2                         	|
+| Form 1                         	|
+|                                  	|
+|                                  	|
+|                                  	|
+|                                  	|
+|                                  	|
+|                                  	|
+|                                  	|
 If you are new to 3D printing and unsure which category of printer to be trained on first, this article does a good job of introducing the two technologies: https://all3dp.com/fdm-vs-sla/
 
 ## Training
