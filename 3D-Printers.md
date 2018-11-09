@@ -1,23 +1,20 @@
-**Work in progress**</u> <br />
-<br />
+**Work in progress**
+
 lab64 has four 3D printers available for use during normal business hours by students that have completed the training with a lab64 CA. The printers are separated into two categories, each requiring their own training. 
 
 **Printers are available from 9am to 5pm on weekdays unless the student has been trained and granted after hours access**
-{| class="wikitable"
-  |+ 
-|-
-  ! Fused Deposition (FDM) Printers
-  ! Stereolithography (SLA) Printers
-|-
-  | Ultimaker 3
-  | Form 2
-|-
-  | LulzBot TAZ 6
-  | Form 1
-|-
-  | <ul><li>Rapid prototyping <li> Low-cost models <li> For experimenting <li> When precision and surface finish are not crucial </ul>
-  | valign ="top" | <ul><li>When intricate details and/or a very smooth surface finish is crucial <li> When strength and durability of the model is not crucial <li> For creating intricate molds for casting </ul>
-|}
+
+| Fused Deposition (FDM) Printers                                       	| Stereolithography (SLA) Printers 	|
+|-----------------------------------------------------------------------	|----------------------------------	|
+| * Ultimaker 3                                                           	| * Form 2                         	|
+| * LulzBot TAZ 6                                                         	| * Form 1                         	|
+| * Rapid prototyping                                                     	|                                  	|
+| * Low-cost models                                                       	|                                  	|
+| * For experimenting                                                     	|                                  	|
+| * When precision and surface finish are not crucial                     	|                                  	|
+| * When intricate details and/or a very smooth surface finish is crucial 	|                                  	|
+| * When strength and durability of the model is not crucial              	|                                  	|
+| * For creating intricate molds for casting                              	|                                  	|
 
 If you are new to 3D printing and unsure which category of printer to be trained on first, this article does a good job of introducing the two technologies: https://all3dp.com/fdm-vs-sla/
 

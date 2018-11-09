@@ -53,6 +53,7 @@
    * [[FPGA Workshop]]
    * [[Smart Plug]]
 
-[[**Learning Electronics**]]
+**Learning Electronics**
+* [[Dear Reader]]
 * [[Kirchhoff's Laws]]
 * [[Passive Components]]
