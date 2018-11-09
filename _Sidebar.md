@@ -5,7 +5,8 @@
 **Lab Access**
 * [[Safety Training]]
 * [[Expected Lab Behavior]]
-* [[004 Access]]
+* [[Workshop Access]]
+* [[Machine Tools]]
 
 **Equipment**
 * [[Equipment]]
@@ -22,7 +23,6 @@
 * [[3D Printers]]
 
 **Tutorials and Procedures**
-
 * [[Installing Solidworks]]
 * [[Installing Altium]]
 * [[Installing CST]]
@@ -49,7 +49,6 @@
 * [[(Workshop Sequence) Soldering Track]]
 * [[(Workshop Sequence) FPGA Workshop]]
 * [[(Workshop Sequence) Smart Plug]]
-
 
 **Learning Electronics**
 [[Dear Reader]]
