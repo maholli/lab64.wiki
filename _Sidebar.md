@@ -3,6 +3,7 @@
 * [[Using GitHub]]
 
 **Lab Access**
+* [[How To Get Access]]
 * [[Safety Training]]
 * [[Expected Lab Behavior]]
 * [[Workshop Access]]

@@ -16,7 +16,9 @@ The current MECHANICAL MENTORS are:
 ## Does Your Job Fit?
 Some machining jobs won't fit our machine shop access model. Our goal is to facilitate rapid system prototyping, NOT train machinists.
 * If your job requires spending up to a few (no, really, a few) hours in the machine shop, then your job is a good match for our program and facilities.
+
 `We will pay for up to 24 hours of student shop time for your projects during any given Quarter.`
+
 * If your job requires a significant amount of shop time (i.e., more than eight 8 hours) then we will help you solicit quotations for your job and find a shop the will provide your parts in a timely and cost effective manner.
 * If you have access to PRL (productrealization.stanford.edu) and you want to do your work there, no problem!
 <br>
