@@ -23,16 +23,18 @@
 * [[3D Printers]]
 
 **Tutorials and Procedures**
-* [[Installing Solidworks]]
-* [[Installing Altium]]
-* [[Installing CST]]
-* [[Installing IceStorm]]
-* [[Installing EAGLE on a PC]]
-* [[Installing EAGLE on a Mac]]
 * [[Sending Out a PCB for Fabrication]]
-* [[Accessing Keysight Design Tools]]
-* [[Accessing Computers Remotely]]
-* [[Accessing the DE10-Nano Boards]]
+* Installing:
+   * [[Solidworks]]
+   * [[Altium]]
+   * [[CST]]
+   * [[IceStorm]]
+   * [[EAGLE on a PC]]
+   * [[EAGLE on a Mac]]
+* Accessing:
+   * [[Keysight Design Tools]]
+   * [[lab64 Cluster]]
+   * [[DE10-Nano Boards]]
 
 **Projects**
 * [[Bike Light Persistence of Vision Project]]
@@ -44,13 +46,13 @@
 * [[Advanced Soldering Kit: 2.4 Ghz Radar]]
 * [[Using Git]]
 * [[Prototyping Techniques]]
-* [[(Workshop Sequence) 3D Modeling Track]]
-* [[(Workshop Sequence) PCB Design Track]]
-* [[(Workshop Sequence) Soldering Track]]
-* [[(Workshop Sequence) FPGA Workshop]]
-* [[(Workshop Sequence) Smart Plug]]
+* Workshop Sequences
+   * [[3D Modeling Track]]
+   * [[PCB Design Track]]
+   * [[Soldering Track]]
+   * [[FPGA Workshop]]
+   * [[Smart Plug]]
 
-**Learning Electronics**
-[[Dear Reader]]
+[[**Learning Electronics**]]
 * [[Kirchhoff's Laws]]
 * [[Passive Components]]
